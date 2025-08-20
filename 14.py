@@ -1,0 +1,10 @@
+pop = 80000
+men = 0.52 * pop
+women = 0.48 * pop
+lit = 0.48 * pop
+lit_men = 0.35 * pop
+lit_women = lit - lit_men
+illit_men = men - lit_men
+illit_women = women - lit_women
+print("Illiterate Men =", illit_men)
+print("Illiterate Women =", illit_women)
